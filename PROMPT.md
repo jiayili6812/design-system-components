@@ -15,8 +15,12 @@ How to work:
 - Give me the finished file as a single .html file.
 
 My document: [what it is, its sections, and who it's for]
+
 Page size: [portrait (default) or landscape]
+
 Fonts: [name the fonts, or "keep the defaults"]
+
 Colors: [which allowed color for each role, or "keep the defaults"]
+
 Content: [paste or attach the text, and attach photos]
 ---
