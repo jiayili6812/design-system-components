@@ -14,13 +14,10 @@ How to work:
 - Before showing me each round, check every page for text overflowing the margins, blocks split across pages, and near-empty pages, and fix them.
 - Give me the finished file as a single .html file.
 
-My document: [what it is, its sections, and who it's for]
 
-Page size: [portrait (default) or landscape]
+Fonts: (the current default is Georgia for body text and Helvetica for headings, margins etc.
 
-Fonts: [name the fonts, or "keep the defaults"]
+Colors: paste in the final CSS from what you tweaked in the webpage.
 
-Colors: [which allowed color for each role, or "keep the defaults"]
-
-Content: [paste or attach the text, and attach photos]
+Content: google doc link
 ---
