@@ -2,13 +2,14 @@
 
 Static design system components gallery, published with GitHub Pages.
 
-`index.html` is the self-contained published document. All page styles, scripts,
-and images are embedded, so no build step or additional assets are required.
+`index.html` is copied from `design-system-components.html`. Its pagination
+library is included at `lib/paged.polyfill.min.js`. No build step is required.
 
 ## Update the site
 
-Replace `index.html` with the latest built `document-design-system-components.html`,
-then commit and push to `main`. GitHub Pages publishes from the repository root.
+Replace `index.html` with the latest `design-system-components.html` and keep
+its referenced assets alongside it, then commit and push to `main`.
+GitHub Pages publishes from the repository root.
 
 ## Local preview
 
